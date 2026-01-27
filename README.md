@@ -26,5 +26,9 @@ Personal portfolio website developed using **ASP.NET Web Forms and C#**.
 ### Project Details
 ![Project Details](images/Project2.png)
 
+## 🔗 Connect with Me
+- LinkedIn: https://www.linkedin.com/in/swati-singh-b6170b25b/
+- GitHub: https://github.com/Swatisingh8840
+
 ## 👩‍💻 Author
 Swati Singh
